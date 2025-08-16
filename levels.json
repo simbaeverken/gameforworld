@@ -1,0 +1,639 @@
+[
+  {
+    "title": "Weekdays basics",
+    "questions": [
+      {
+        "q": "What is the first day of the ISO week?",
+        "choices": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What day comes after Monday?",
+        "choices": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which is a weekend day?",
+        "choices": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Thursday",
+          "Sunday"
+        ],
+        "answer": 5
+      },
+      {
+        "q": "How many days are in a week?",
+        "choices": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What day comes before Friday?",
+        "choices": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "title": "Months basics",
+    "questions": [
+      {
+        "q": "What is the first month of the year?",
+        "choices": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What comes after February?",
+        "choices": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which month has 28 or 29 days?",
+        "choices": [
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many months are in a year?",
+        "choices": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What month is between June and August?",
+        "choices": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "answer": 6
+      }
+    ]
+  },
+  {
+    "title": "Abbreviations",
+    "questions": [
+      {
+        "q": "Abbreviation of Wednesday?",
+        "choices": [
+          "Mon",
+          "Wed",
+          "Wen",
+          "Wes"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Abbreviation of September?",
+        "choices": [
+          "Sep",
+          "Sept.",
+          "Set",
+          "Sp"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Abbreviation of Thursday?",
+        "choices": [
+          "Thu",
+          "Thur",
+          "Thr",
+          "Thus"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Abbreviation of August?",
+        "choices": [
+          "Aug",
+          "Ag",
+          "Au",
+          "As"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Abbreviation of January?",
+        "choices": [
+          "Jn",
+          "Ja",
+          "Jan",
+          "Jny"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "title": "Orders and sequences",
+    "questions": [
+      {
+        "q": "Which month is the 10th?",
+        "choices": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "answer": 9
+      },
+      {
+        "q": "What is the 3rd day of the week (ISO)?",
+        "choices": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which month comes before May?",
+        "choices": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is the 7th month?",
+        "choices": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "answer": 6
+      },
+      {
+        "q": "Which comes after Sunday?",
+        "choices": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday",
+          "Back to Monday"
+        ],
+        "answer": 7
+      }
+    ]
+  },
+  {
+    "title": "Seasons (general)",
+    "questions": [
+      {
+        "q": "Which months are usually in summer in the Northern Hemisphere?",
+        "choices": [
+          "Dec-Feb",
+          "Mar-May",
+          "Jun-Aug",
+          "Sep-Nov"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which season contains March in the Northern Hemisphere?",
+        "choices": [
+          "Winter",
+          "Spring",
+          "Summer",
+          "Autumn"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which months are in winter (North)?",
+        "choices": [
+          "Dec-Feb",
+          "Mar-May",
+          "Jun-Aug",
+          "Sep-Nov"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which season has September (North)?",
+        "choices": [
+          "Winter",
+          "Spring",
+          "Summer",
+          "Autumn"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which season has June (North)?",
+        "choices": [
+          "Winter",
+          "Spring",
+          "Summer",
+          "Autumn"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "title": "Day origins",
+    "questions": [
+      {
+        "q": "Thursday is named after:",
+        "choices": [
+          "Moon",
+          "Tiw",
+          "Thor",
+          "Frigg"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wednesday is named after:",
+        "choices": [
+          "Woden/Odin",
+          "Saturn",
+          "Sun",
+          "Mars"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Friday is named after:",
+        "choices": [
+          "Frigg",
+          "Thor",
+          "Sun",
+          "Tiw"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Tuesday is named after:",
+        "choices": [
+          "Tiw",
+          "Sun",
+          "Moon",
+          "Juno"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Saturday is named after:",
+        "choices": [
+          "Saturn",
+          "Sun",
+          "Maia",
+          "Janus"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "title": "Month origins I",
+    "questions": [
+      {
+        "q": "January is named after:",
+        "choices": [
+          "Janus",
+          "Juno",
+          "Julius Caesar",
+          "Augustus"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "March is named after:",
+        "choices": [
+          "Mars",
+          "Maia",
+          "Mercury",
+          "May"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "June is named after:",
+        "choices": [
+          "Juno",
+          "Janus",
+          "Julius Caesar",
+          "Augustus"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "July is named after:",
+        "choices": [
+          "Juno",
+          "Julius Caesar",
+          "Janus",
+          "Jupiter"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "August is named after:",
+        "choices": [
+          "Augustus",
+          "Aurora",
+          "Aquila",
+          "April"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "title": "Month origins II",
+    "questions": [
+      {
+        "q": "May is named after:",
+        "choices": [
+          "Maia",
+          "Mars",
+          "Mercury",
+          "Maye"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "April likely comes from Latin meaning:",
+        "choices": [
+          "to open",
+          "to fight",
+          "to count",
+          "to burn"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "February relates to:",
+        "choices": [
+          "festival of purification",
+          "farming",
+          "sea voyages",
+          "snow"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "October was originally which month number in Roman calendar?",
+        "choices": [
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "December was originally which number?",
+        "choices": [
+          "10",
+          "11",
+          "12",
+          "7"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "title": "Calendars & leap years",
+    "questions": [
+      {
+        "q": "Leap year adds a day to which month?",
+        "choices": [
+          "January",
+          "February",
+          "March",
+          "April"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How often is leap year (rule of thumb)?",
+        "choices": [
+          "Every 2 years",
+          "Every 3 years",
+          "Every 4 years",
+          "Every 5 years"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Century years are leap only if divisible by:",
+        "choices": [
+          "100",
+          "200",
+          "300",
+          "400"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which is a leap year?",
+        "choices": [
+          "1900",
+          "2000",
+          "2100",
+          "2200"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many days in a non-leap year?",
+        "choices": [
+          "364",
+          "365",
+          "366",
+          "367"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "title": "Applied knowledge",
+    "questions": [
+      {
+        "q": "If today is Friday, what day is in 3 days?",
+        "choices": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "If it's March now, which month in two months?",
+        "choices": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "answer": 4
+      },
+      {
+        "q": "Which day names the weekend pair?",
+        "choices": [
+          "Thursday & Friday",
+          "Friday & Saturday",
+          "Saturday & Sunday",
+          "Sunday & Monday"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How many months have 31 days?",
+        "choices": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is the last month of the year?",
+        "choices": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        "answer": 11
+      }
+    ]
+  }
+]

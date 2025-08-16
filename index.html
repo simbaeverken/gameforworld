@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Английский календарь Еркена</title>
+    <link rel="icon" href="assets/img/day_01.svg">
+    <link rel="stylesheet" href="styles.css"/>
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand" id="brand">Английский календарь Еркена</div>
+      <nav class="nav">
+        <button id="navGame"></button>
+        <button id="navInfo" class="secondary"></button>
+        <button id="navBook" class="secondary"></button>
+        <button id="navChat" class="secondary"></button>
+      </nav>
+      <div class="lang-select">
+        <label for="langSel" id="langLabel">Язык</label>
+        <select id="langSel">
+          <option value="ru">Рус</option>
+          <option value="kk">Қаз</option>
+          <option value="en">Eng</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="main">
+      <section id="viewHome" class="grid hero">
+        <div class="card">
+          <h1 id="title">Английский календарь Еркена</h1>
+          <p id="goalsText">...</p>
+          <div class="kpi">
+            <div class="badge" id="badgeScore">Score: 0</div>
+            <div class="badge" id="badgeLevel">Level: 1</div>
+            <div class="badge" id="badgeLives">Lives: 3</div>
+          </div>
+          <div style="margin-top:12px; display:flex; gap:8px">
+            <button id="btnStart"></button>
+            <button id="btnContinue" class="secondary"></button>
+          </div>
+        </div>
+        <div class="visual"></div>
+      </section>
+
+      <section id="viewGame" style="display:none">
+        <div class="card">
+          <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap">
+            <div class="badge" id="hudLevel"></div>
+            <div class="badge" id="hudLives"></div>
+            <div class="badge" id="hudTimer"></div>
+            <div class="badge" id="hudScore"></div>
+          </div>
+          <div class="progress" style="margin:12px 0 4px 0"><i id="bar"></i></div>
+          <div class="qarea">
+            <h3 id="qTitle"></h3>
+            <div class="choices" id="choices"></div>
+          </div>
+          <div style="margin-top:12px; display:flex; gap:8px">
+            <button id="btnNext"></button>
+            <button id="btnRetry" class="secondary"></button>
+          </div>
+        </div>
+      </section>
+
+      <section id="viewInfo" style="display:none">
+        <div class="grid cols-2 info">
+          <article class="card">
+            <h2 id="goalsTitle"></h2>
+            <p id="goalsText2"></p>
+          </article>
+          <article class="card">
+            <h2 id="originDaysTitle"></h2>
+            <p id="originDaysText"></p>
+          </article>
+          <article class="card">
+            <h2 id="originMonthsTitle"></h2>
+            <p id="originMonthsText"></p>
+          </article>
+          <article class="card">
+            <h2 id="factsTitle"></h2>
+            <p id="factsText"></p>
+          </article>
+          <article class="card">
+            <h2 id="authorTitle"></h2>
+            <p id="authorText"></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="viewBook" style="display:none">
+        <div class="card">
+          <h2 id="bookHint"></h2>
+          <div id="bookGrid" class="book" style="margin-top:12px"></div>
+        </div>
+      </section>
+
+      <section id="viewChat" style="display:none">
+        <div class="card chat">
+          <div id="chatLog" class="log"></div>
+          <div style="display:flex; gap:8px">
+            <input id="chatInput" placeholder="..." style="flex:1; padding:10px 12px; border-radius:12px; border:1px solid rgba(0,0,0,0.1)"/>
+            <button id="chatSend"></button>
+          </div>
+          <div class="small">Чат работает офлайн и отвечает на часто задаваемые вопросы по ключевым словам.</div>
+        </div>
+      </section>
+
+      <div class="footer small">© 2025 Еркен. Все права защищены. Сделано с любовью к учебе.</div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
